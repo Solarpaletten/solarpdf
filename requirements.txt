@@ -1,0 +1,12 @@
+# SOLARPDF Dependencies
+
+# PDF Processing (no external dependencies required!)
+PyMuPDF>=1.23.0
+Pillow>=10.0.0
+
+# Testing (для создания тестовых PDF)
+reportlab>=4.0.0
+
+# Note: PyMuPDF работает "из коробки"
+# Не требует Poppler или других системных зависимостей
+# Кроссплатформенный: macOS, Linux, Windows
